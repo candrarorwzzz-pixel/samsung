@@ -1,0 +1,2 @@
+# samsung
+APPLIKASI ANDROID DAN IOS
